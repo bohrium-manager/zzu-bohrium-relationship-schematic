@@ -1,0 +1,9 @@
+SYNTHETIC INTERFACE ONLY: not a real biological claim, paper, or fixed case.
+In the synthetic example, Ligand L is extracellular.
+In the synthetic example, Receptor R spans the cell membrane.
+In the synthetic example, Ligand L activates Receptor R.
+In the synthetic example, Receptor R phosphorylates Kinase K in the cytosol.
+In the synthetic example, Kinase K activates Transcription Factor T in the cytosol.
+In the synthetic example, Transcription Factor T inhibits Kinase K as negative feedback.
+In the synthetic example, Complex KT contains Kinase K and Transcription Factor T in the cytosol.
+All entities, relations, locations and colors in this file are invented interface data.

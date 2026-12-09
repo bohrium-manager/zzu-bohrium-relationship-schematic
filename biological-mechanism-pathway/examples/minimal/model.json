@@ -1,0 +1,33 @@
+{
+  "schema_version": "biological-mechanism-pathway/v1",
+  "case_id": "SYN-PATHWAY-MINIMAL",
+  "title": "Synthetic membrane pathway (interface only)",
+  "sources": [{"id":"S1","path":"sources.txt","sha256":"c849c3296bf41c5847938d5a3b6ae226402834fd5c7c001bb1b6c4c95cb74697","version":null}],
+  "entities": [
+    {"id":"L","label":"Ligand L","kind":"protein","color":"#fff4df","evidence":[{"source":"S1","locator":"sources.txt#line=2-2","quote":"Ligand L is extracellular"}]},
+    {"id":"R","label":"Receptor R","kind":"receptor","color":"#d8eef8","evidence":[{"source":"S1","locator":"sources.txt#line=3-3","quote":"Receptor R spans the cell membrane"}]},
+    {"id":"K","label":"Kinase K","kind":"protein","color":"#d8eef8","aliases":[{"name":"K","evidence":{"source":"S1","locator":"sources.txt#line=5-5","quote":"Kinase K"}}],"evidence":[{"source":"S1","locator":"sources.txt#line=5-5","quote":"Kinase K"}]},
+    {"id":"T","label":"Transcription Factor T","kind":"protein","color":"#e7dcfa","evidence":[{"source":"S1","locator":"sources.txt#line=6-6","quote":"Transcription Factor T"}]}
+  ],
+  "regions": [
+    {"id":"outside","label":"Extracellular","kind":"compartment","order":1,"evidence":[{"source":"S1","locator":"sources.txt#line=2-2","quote":"extracellular"}]},
+    {"id":"membrane","label":"Cell membrane","kind":"membrane","order":2,"evidence":[{"source":"S1","locator":"sources.txt#line=3-3","quote":"cell membrane"}]},
+    {"id":"cytosol","label":"Cytosol","kind":"compartment","order":3,"evidence":[{"source":"S1","locator":"sources.txt#line=5-5","quote":"cytosol"}]}
+  ],
+  "localizations": [
+    {"entity":"L","region":"outside","placement":"inside","evidence":[{"source":"S1","locator":"sources.txt#line=2-2","quote":"Ligand L is extracellular"}]},
+    {"entity":"R","region":"membrane","placement":"membrane","evidence":[{"source":"S1","locator":"sources.txt#line=3-3","quote":"Receptor R spans the cell membrane"}]},
+    {"entity":"K","region":"cytosol","placement":"inside","evidence":[{"source":"S1","locator":"sources.txt#line=5-5","quote":"Kinase K in the cytosol"}]},
+    {"entity":"T","region":"cytosol","placement":"inside","evidence":[{"source":"S1","locator":"sources.txt#line=6-6","quote":"Transcription Factor T in the cytosol"}]}
+  ],
+  "relations": [
+    {"id":"E-LR","source":"L","target":"R","type":"activates","direction":"forward","label":"activates","evidence":[{"source":"S1","locator":"sources.txt#line=4-4","quote":"Ligand L activates Receptor R"}]},
+    {"id":"E-RK","source":"R","target":"K","type":"modifies","direction":"forward","label":"phosphorylates","mechanism":"phosphorylation","evidence":[{"source":"S1","locator":"sources.txt#line=5-5","quote":"Receptor R phosphorylates Kinase K"}]},
+    {"id":"E-KT","source":"K","target":"T","type":"activates","direction":"forward","label":"activates","evidence":[{"source":"S1","locator":"sources.txt#line=6-6","quote":"Kinase K activates Transcription Factor T"}]},
+    {"id":"E-TK","source":"T","target":"K","type":"inhibits","direction":"forward","label":"inhibits (negative feedback)","evidence":[{"source":"S1","locator":"sources.txt#line=7-7","quote":"Transcription Factor T inhibits Kinase K as negative feedback"}]}
+  ],
+  "groups": [{"id":"KT","label":"Complex KT","kind":"containment","members":["K","T"],"color":"#e5f4e4","evidence":[{"source":"S1","locator":"sources.txt#line=8-8","quote":"Complex KT contains Kinase K and Transcription Factor T"}]}],
+  "legend_title": "Synthetic notation",
+  "notes": "Synthetic interface example; no real biological or benchmark claim.",
+  "layout": {"node_width":180,"node_height":60,"rank_gap":105}
+}

@@ -1,0 +1,7 @@
+{
+  "case_id": "SYN-PATHWAY-MINIMAL",
+  "title": "Synthetic pathway with membrane and feedback",
+  "output_contract": ["case_id", "status", "editable_source", "export_artifact", "content_map", "compliance_checks", "exceptions"],
+  "labels": {"synthetic": true, "formal_case": false},
+  "task": "Build the synthetic labeled pathway, then apply edits.json and export a real PDF plus 300-dpi PNG."
+}

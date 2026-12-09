@@ -1,0 +1,17 @@
+{
+  "operations": [
+    {
+      "op": "set_node_label",
+      "target": "K",
+      "value": "K",
+      "reason": "Use the explicitly evidenced synthetic alias K",
+      "evidence": [{"source":"S1","locator":"sources.txt#line=5-5","quote":"Kinase K"}]
+    },
+    {
+      "op": "set_fill",
+      "target": "K",
+      "value": "#e8f3fb",
+      "reason": "Synthetic visual-only edit"
+    }
+  ]
+}
