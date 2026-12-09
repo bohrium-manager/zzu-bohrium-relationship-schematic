@@ -1,0 +1,2 @@
+# Optional preferred renderer. Core indexing/validation/SVG generation uses only the Python standard library.
+cairosvg>=2.7,<3

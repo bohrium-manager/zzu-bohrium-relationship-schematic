@@ -1,0 +1,12 @@
+{
+  "example_only": true,
+  "operations": [
+    {
+      "id": "style-example",
+      "op": "set_fill",
+      "target": "kinase_a",
+      "value": "#E8F1FA",
+      "reason": "Synthetic demonstration of a source-preserving cosmetic edit"
+    }
+  ]
+}

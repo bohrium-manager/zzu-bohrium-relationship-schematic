@@ -1,0 +1,5 @@
+SYNTHETIC INTERFACE EXAMPLE — NOT A FORMAL CHALLENGE CASE.
+Kinase A activates Protein B in this synthetic example.
+Protein B inhibits Reporter C in this synthetic example.
+Complex AD contains Kinase A and Factor D in this synthetic example.
+The direction of the association between Reporter C and Factor D is not specified.

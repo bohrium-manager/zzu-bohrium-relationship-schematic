@@ -1,0 +1,92 @@
+{
+  "schema_version": "evidence-schematic/v1",
+  "case_id": "synthetic-minimal",
+  "title": "Synthetic relationship schematic — interface example only",
+  "canvas": {
+    "width": 1200,
+    "height": 760,
+    "orientation": "vertical",
+    "font_family": "Arial, Noto Sans, sans-serif"
+  },
+  "entities": [
+    {
+      "id": "kinase_a",
+      "label": "Kinase A",
+      "kind": "synthetic entity",
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=2", "quote": "Kinase A activates Protein B in this synthetic example."}]
+    },
+    {
+      "id": "protein_b",
+      "label": "Protein B",
+      "kind": "synthetic entity",
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=2", "quote": "Kinase A activates Protein B in this synthetic example."}]
+    },
+    {
+      "id": "reporter_c",
+      "label": "Reporter C",
+      "kind": "synthetic entity",
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=3", "quote": "Protein B inhibits Reporter C in this synthetic example."}]
+    },
+    {
+      "id": "factor_d",
+      "label": "Factor D",
+      "kind": "synthetic entity",
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=5", "quote": "The direction of the association between Reporter C and Factor D is not specified."}]
+    }
+  ],
+  "relations": [
+    {
+      "id": "activation_ab",
+      "source": "kinase_a",
+      "target": "protein_b",
+      "type": "activates",
+      "direction": "forward",
+      "label": "activates",
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=2", "quote": "Kinase A activates Protein B in this synthetic example."}]
+    },
+    {
+      "id": "inhibition_bc",
+      "source": "protein_b",
+      "target": "reporter_c",
+      "type": "inhibits",
+      "direction": "forward",
+      "label": "inhibits",
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=3", "quote": "Protein B inhibits Reporter C in this synthetic example."}]
+    },
+    {
+      "id": "unknown_cd",
+      "source": "reporter_c",
+      "target": "factor_d",
+      "type": "associated",
+      "direction": "unknown",
+      "label": null,
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=5", "quote": "The direction of the association between Reporter C and Factor D is not specified."}]
+    }
+  ],
+  "groups": [
+    {
+      "id": "complex_ad",
+      "label": "Complex AD",
+      "members": ["kinase_a", "factor_d"],
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=4", "quote": "Complex AD contains Kinase A and Factor D in this synthetic example."}]
+    }
+  ],
+  "sources": [
+    {
+      "id": "synthetic_source",
+      "path": "source.txt",
+      "version": null,
+      "sha256": "5b7a8c66f71340ceb6a2174c0270d40e2bea0207b5ffa5afd801a1984928ad12"
+    }
+  ],
+  "uncertainty": [
+    {
+      "id": "direction_cd",
+      "kind": "unknown_direction",
+      "message": "The synthetic source explicitly does not specify association direction.",
+      "related_ids": ["unknown_cd"],
+      "evidence": [{"source": "synthetic_source", "locator": "source.txt#line=5", "quote": "The direction of the association between Reporter C and Factor D is not specified."}]
+    }
+  ],
+  "example_only": true
+}

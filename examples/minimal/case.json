@@ -1,0 +1,16 @@
+{
+  "case_id": "synthetic-minimal",
+  "materials": ["source.txt"],
+  "output_contract": [
+    "editable_source",
+    "exported_artifacts",
+    "rendered_preview",
+    "entity_relation_table",
+    "verification_report",
+    "sources",
+    "uncertainty",
+    "change_records"
+  ],
+  "example_only": true,
+  "note": "Synthetic interface example; not a platform case, answer, control, score, or execution record."
+}
