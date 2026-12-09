@@ -1,0 +1,44 @@
+{
+  "schema_version": "source-value-chart/v1",
+  "case_id": "synthetic-minimal-chart",
+  "title": "Synthetic response by genotype and time (interface example only)",
+  "chart_type": "grouped_bar",
+  "source": {
+    "path": "data.csv",
+    "sha256": "4bc80a79902564334f8742720ee3cd9363a1de4ad4fe1d357841bb8c1fb127c5",
+    "version": null
+  },
+  "filters": [],
+  "encoding": {
+    "x": {
+      "field": "Time_h",
+      "label": "Time (h)",
+      "type": "category",
+      "unit": "h",
+      "categories": ["0", "24"]
+    },
+    "y": {
+      "field": "Response_percent",
+      "label": "Response (%)",
+      "type": "number",
+      "unit": "%",
+      "domain": [0, 30]
+    },
+    "series": {
+      "field": "Genotype",
+      "label": "Genotype",
+      "order": ["WT", "KO"]
+    },
+    "error": {
+      "field": "SEM_percent",
+      "meaning": "SEM provided in the synthetic source; not recomputed"
+    }
+  },
+  "canvas": {"width": 1000, "height": 700},
+  "style": {
+    "series_colors": {"WT": "#2166AC", "KO": "#B2182B"},
+    "font_family": "Arial, Noto Sans, sans-serif"
+  },
+  "uncertainty": [],
+  "example_only": true
+}

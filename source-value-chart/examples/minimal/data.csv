@@ -1,0 +1,5 @@
+Genotype,Time_h,Response_percent,SEM_percent
+WT,0,10,1
+WT,24,25,2
+KO,0,8,0.8
+KO,24,15,1.5

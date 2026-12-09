@@ -1,0 +1,5 @@
+# Core CSV/JSON parsing, SVG rendering, and read-back use only Python standard library.
+# Optional XLSX input:
+openpyxl>=3.1,<4
+# Optional preferred SVG export backend; fallback is LibreOffice + pdftoppm:
+cairosvg>=2.7,<3

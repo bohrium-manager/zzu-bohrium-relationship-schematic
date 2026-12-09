@@ -1,0 +1,17 @@
+{
+  "schema_version": "source-value-chart-style/v1",
+  "background": "#FFFFFF",
+  "text": "#172033",
+  "muted": "#5F6B7A",
+  "axis": "#293442",
+  "grid": "#DDE3EA",
+  "palette": ["#2166AC", "#B2182B", "#1B7837", "#762A83", "#E08214", "#2B8CBE", "#8C6D31", "#636363"],
+  "font_family": "Arial, Noto Sans, sans-serif",
+  "font_size": 15,
+  "title_size": 23,
+  "axis_width": 1.5,
+  "line_width": 2.0,
+  "marker_radius": 4.5,
+  "bar_opacity": 0.90,
+  "heatmap_colors": ["#F7FBFF", "#C6DBEF", "#6BAED6", "#2171B5", "#08306B"]
+}

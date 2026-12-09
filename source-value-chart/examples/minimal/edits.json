@@ -1,0 +1,18 @@
+{
+  "example_only": true,
+  "operations": [
+    {
+      "id": "wt-color",
+      "op": "set_series_color",
+      "series": "WT",
+      "value": "#2C7FB8",
+      "reason": "Synthetic style-preservation demonstration"
+    },
+    {
+      "id": "font-size",
+      "op": "set_font_size",
+      "value": 16,
+      "reason": "Synthetic readability edit without changing data or geometry"
+    }
+  ]
+}
