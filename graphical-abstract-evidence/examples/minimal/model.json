@@ -1,0 +1,20 @@
+{
+  "schema_version":"graphical-abstract/v1",
+  "case_id":"SYN-GRAPHICAL-ABSTRACT",
+  "title":"Synthetic graphical abstract (interface only)",
+  "sources":[{"id":"S1","path":"sources.txt","sha256":"af9f687af8f1e06cce942e0cf49ded0c8be18d91224aeddb142928be6266e2fd","version":null}],
+  "panels":[
+    {"id":"Q","order":1,"role":"question","summary":"Does X affect marker Y under condition Q?","entity_ids":[],"relation_ids":[],"chart_ids":[],"evidence":[{"source":"S1","locator":"sources.txt#line=2-2","quote":"Does Entity X affect Entity Y under condition Q?"}]},
+    {"id":"M","order":2,"role":"method","summary":"Directed X-to-Y activation link, synthetic condition Q.","entity_ids":["ENT_X","ENT_Y"],"relation_ids":["ACT"],"chart_ids":[],"evidence":[{"source":"S1","locator":"sources.txt#line=3-3","quote":"Entity X activates Entity Y in synthetic condition Q"}]},
+    {"id":"R","order":3,"role":"result","summary":"Synthetic readout is 1.0 control and 2.0 response in synthetic units.","entity_ids":["ENT_Y"],"relation_ids":[],"chart_ids":["C1"],"evidence":[{"source":"S1","locator":"sources.txt#line=4-4","quote":"control value of 1.0 and a response value of 2.0"}]},
+    {"id":"C","order":4,"role":"conclusion","summary":"Within synthetic condition Q, response is higher; no biological claim.","entity_ids":[],"relation_ids":[],"chart_ids":["C1"],"evidence":[{"source":"S1","locator":"sources.txt#line=5-5","quote":"Within synthetic condition Q only, the response value is higher"}]}
+  ],
+  "entities":[
+    {"id":"ENT_X","label":"Entity X","kind":"small_molecule","evidence":[{"source":"S1","locator":"sources.txt#line=3-3","quote":"Entity X"}]},
+    {"id":"ENT_Y","label":"Entity Y","kind":"protein","evidence":[{"source":"S1","locator":"sources.txt#line=3-3","quote":"Entity Y"}]}
+  ],
+  "relations":[{"id":"ACT","source":"ENT_X","target":"ENT_Y","type":"activates","direction":"forward","label":"activates (synthetic)","evidence":[{"source":"S1","locator":"sources.txt#line=3-3","quote":"Entity X activates Entity Y"}]}],
+  "charts":[{"id":"C1","spec":"chart.json"}],
+  "groups":[],"regions":[],"localizations":[],"uncertainty":[],
+  "layout":{"rank_gap":85}
+}

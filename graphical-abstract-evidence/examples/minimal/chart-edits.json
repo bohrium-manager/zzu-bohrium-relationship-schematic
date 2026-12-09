@@ -1,0 +1,6 @@
+{
+  "operations": [
+    {"op":"set_series_color","series":"series","value":"#3266A8","reason":"Synthetic color-only edit; data are unchanged"},
+    {"op":"set_title","value":"Synthetic source-row values","reason":"Disclose synthetic data in the chart title"}
+  ]
+}

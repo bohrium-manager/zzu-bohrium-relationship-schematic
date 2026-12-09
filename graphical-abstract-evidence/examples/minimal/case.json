@@ -1,0 +1,6 @@
+{
+  "case_id": "SYN-GRAPHICAL-ABSTRACT",
+  "title": "Synthetic graphical abstract interface",
+  "output_contract": ["case_id", "status", "editable_source", "export_artifact", "content_map", "compliance_checks", "exceptions", "data_mapping"],
+  "task": "Use only synthetic sources and data to demonstrate narrative panels, an entity-relation figure or source-data chart, source-preserving local edits, actual exports, and the original output contract."
+}

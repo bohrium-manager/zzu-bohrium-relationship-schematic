@@ -1,0 +1,4 @@
+# Optional preferred renderer; PDF input needs Poppler, with LibreOffice fallback for real export.
+cairosvg>=2.7,<3
+# Optional only for actual XLSX input, read with data_only=True. CSV/TSV/JSON use the standard library.
+openpyxl>=3.1,<4

@@ -1,0 +1,13 @@
+{
+  "schema_version": "graphical-abstract-chart/v1",
+  "case_id": "SYN-GRAPHICAL-ABSTRACT",
+  "title": "Synthetic Marker Y",
+  "chart_type": "bar",
+  "source": {"path":"data.csv","sha256":"365d2b11609ac4a249930a7ff2875774baf43da5b27924a7847ac7527bde830b"},
+  "encoding": {
+    "x":{"field":"group","type":"category","label":"Synthetic group","categories":["Control","Response"]},
+    "y":{"field":"estimate","unit":"synthetic units","label":"Marker Y (synthetic units)"},
+    "error":{"field":"error","meaning":"invented interface error magnitude, not biological uncertainty"}
+  },
+  "canvas":{"width":1000,"height":650}
+}

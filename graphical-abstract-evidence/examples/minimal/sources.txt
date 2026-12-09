@@ -1,0 +1,6 @@
+SYNTHETIC GRAPHICAL ABSTRACT INTERFACE ONLY: this is not a paper or fixed challenge case.
+Research question: Does Entity X affect Entity Y under condition Q?
+Method: Entity X activates Entity Y in synthetic condition Q.
+Result: The synthetic readout is Marker Y (synthetic units), with a control value of 1.0 and a response value of 2.0 in data.csv.
+Conclusion: Within synthetic condition Q only, the response value is higher; this example supports no biological claim.
+All labels, entities, relationships, conditions and values are declared synthetic interface data.

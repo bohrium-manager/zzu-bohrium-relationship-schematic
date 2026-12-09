@@ -1,0 +1,7 @@
+{
+  "operations": [
+    {"op":"set_node_label","target":"ENT_X","value":"Synthetic signal X","reason":"Retain the synthetic-only label","evidence":[{"source":"S1","locator":"sources.txt#line=2-2","quote":"Entity X"}]},
+    {"op":"set_fill","target":"ENT_X","value":"#dcecf8","reason":"Synthetic style-only edit"},
+    {"op":"set_fill","target":"C","value":"#fff0e6","reason":"Synthetic conclusion-panel style edit; narrative unchanged"}
+  ]
+}
