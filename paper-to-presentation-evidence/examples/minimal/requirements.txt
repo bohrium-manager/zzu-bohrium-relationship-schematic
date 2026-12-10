@@ -1,0 +1,2 @@
+# Only needed to create the explicitly synthetic example PDF; not by the actual case pipeline.
+matplotlib>=3.7,<4

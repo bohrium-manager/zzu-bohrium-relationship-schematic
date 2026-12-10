@@ -1,0 +1,18 @@
+{
+  "scope": {"source_id":"sources.txt","quote":"本示例用于检验在真实模板中保持页级主张、来源定位和原生编辑结构的方法。","display":"sources.txt:scope"},
+  "problem": {"source_id":"sources.txt","quote":"问题是把论文主线、科研事实和来源页落进可编辑幻灯片，而不是把段落切成几页。","display":"sources.txt:problem"},
+  "source_kinds": {"source_id":"sources.txt","quote":"组织时分别检查原始文本、原始图形和有物理行号的数据表。","display":"sources.txt:source types"},
+  "method_hash": {"source_id":"sources.txt","quote":"先核对来源文件的实际内容与散列值。","display":"sources.txt:hash"},
+  "method_message": {"source_id":"sources.txt","quote":"再形成每页一条主张和独立的讲解备注。","display":"sources.txt:claim"},
+  "method_render": {"source_id":"sources.txt","quote":"最后把实际PPTX导出为PDF和逐页PNG，检查文本、字体与页数。","display":"sources.txt:render"},
+  "map": {"source_id":"sources.txt","quote":"页级证据映射与备注索引保存在可编辑对象及伴随JSON记录中。","display":"sources.txt:mapping"},
+  "source_numbers": {"source_id":"sources.txt","quote":"数据文件中的1.0与2.0只供界面回归，不描述任何真实实验。","display":"sources.txt:synthetic values"},
+  "error_rule": {"source_id":"sources.txt","quote":"误差列用于测试已报告误差值的传递，不由此推断标准差、标准误或显著性。","display":"sources.txt:error rule"},
+  "different_visuals": {"source_id":"sources.txt","quote":"原图裁剪和按原始数据驱动的原生图表必须分别标识，各自限定可编辑范围。","display":"sources.txt:visual roles"},
+  "review_rule": {"source_id":"sources.txt","quote":"未经过逐页人工或Agent视觉检查的预览不能自动认定为版面通过。","display":"sources.txt:review"},
+  "edit_rule": {"source_id":"sources.txt","quote":"修改已有PPT时，只改动得到明确授权的目标页和目标形状。","display":"sources.txt:edit authorization"},
+  "uncertainty": {"source_id":"sources.txt","quote":"没有证据支持的数值、单位、图号和结论必须保留为不确定性，不得补造。","display":"sources.txt:uncertainty"},
+  "control_cell": {"source_id":"measurements.csv","source_row":2,"column":"value","quote":"1.0","display":"measurements.csv r2:value"},
+  "response_cell": {"source_id":"measurements.csv","source_row":3,"column":"value","quote":"2.0","display":"measurements.csv r3:value"},
+  "original_figure": {"source_id":"synthetic_source.pdf","page":1,"quote":"Figure 1. Synthetic interface illustration, not a research result.","display":"PDF p.1: original synthetic graphic"}
+}
