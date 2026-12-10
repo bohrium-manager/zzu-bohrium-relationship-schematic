@@ -1,0 +1,176 @@
+{
+  "schema": "academic-presentation/v1",
+  "case_id": "SYN-COMPOSE-001",
+  "operation": "compose",
+  "presentation": {
+    "source_deck": "@TARGET_TEMPLATE_ABSOLUTE@",
+    "source_deck_required": true,
+    "source_deck_sha256": "@TEMPLATE_HASH@",
+    "expected_slide_count": 6,
+    "max_slide_count": 6,
+    "size_inches": [13.333333333, 7.5],
+    "font_name": "Noto Sans CJK SC",
+    "accent_rgb": "#3667A7",
+    "min_body_font_pt": 16,
+    "citation_box": [0.055, 0.89, 0.89, 0.08]
+  },
+  "slides": [
+    {
+      "id": "opening",
+      "role": "opening",
+      "title": "SYNTHETIC INTERFACE",
+      "title_kind": "navigation",
+      "layout": "Title Only",
+      "elements": [
+        {
+          "id": "scope",
+          "kind": "text",
+          "text": "本示例检验页级主张、来源定位和原生编辑结构。",
+          "evidence": ["scope"],
+          "box": [0.07, 0.27, 0.86, 0.40],
+          "font_size_pt": 22,
+          "font_name": "Noto Sans CJK SC"
+        }
+      ],
+      "notes": {
+        "body": "先说明这是接口测试，而不是论文研究结论。之后展示从来源文本到原生幻灯片的技术路径，不用示例数字讲任何科研效果。",
+        "evidence": ["scope"]
+      }
+    },
+    {
+      "id": "problem",
+      "role": "question",
+      "title": "页面组织，而非段落切分",
+      "title_kind": "navigation",
+      "layout": "Title Only",
+      "elements": [
+        {
+          "id": "main-problem",
+          "kind": "text",
+          "paragraphs": [
+            {"text": "主线、科研事实与来源页必须共同落到页面。", "evidence": ["problem"]},
+            {"text": "原始文本、图形与数据表分别处理。", "evidence": ["source_kinds"]}
+          ],
+          "box": [0.075, 0.24, 0.85, 0.48],
+          "font_size_pt": 22,
+          "font_name": "Noto Sans CJK SC"
+        }
+      ],
+      "notes": {
+        "body": "先让听众理解转换的基本问题，再区分哪些证据适合原句、原图裁剪或原生图表，而不是照搬摘要的段落顺序。",
+        "evidence": ["problem", "source_kinds"]
+      }
+    },
+    {
+      "id": "method",
+      "role": "method",
+      "title": "从来源到可复核演示",
+      "title_kind": "navigation",
+      "layout": "Title Only",
+      "elements": [
+        {
+          "id": "ordered-method",
+          "kind": "flow",
+          "box": [0.075, 0.28, 0.85, 0.42],
+          "font_size_pt": 18,
+          "paragraphs": [
+            {"id": "read", "text": "核对实际来源", "evidence": ["method_hash"]},
+            {"id": "organize", "text": "形成页级主张", "evidence": ["method_message"]},
+            {"id": "export", "text": "真实导出复核", "evidence": ["method_render"]}
+          ]
+        }
+      ],
+      "notes": {
+        "body": "讲解顺序是先把来源固定到实际文件，再建立页面主线，最后用真实导出结果检查页面。三步对应不同责任，不能把写出PPTX直接当成完成复核。",
+        "evidence": ["method_hash", "method_message", "method_render"]
+      }
+    },
+    {
+      "id": "source-visual",
+      "role": "evidence",
+      "title": "Original figure ≠ new chart",
+      "title_kind": "navigation",
+      "layout": "Title Only",
+      "elements": [
+        {
+          "id": "original-figure",
+          "kind": "figure",
+          "file": "@CROP_ARTIFACT_ABSOLUTE@",
+          "artifact_sha256": "@CROP_HASH@",
+          "artifact_provenance": {},
+          "evidence": ["original_figure"],
+          "box": [0.08, 0.22, 0.84, 0.60]
+        }
+      ],
+      "notes": {
+        "body": "此页仅保留合成PDF页面的一个裁剪视觉材料。它可以移动、缩放和继续裁剪，但没有被声称重新绘制为可编辑的数据点；下一页展示另一种数据来源。",
+        "evidence": ["different_visuals"]
+      }
+    },
+    {
+      "id": "native-chart",
+      "role": "evidence",
+      "title": "Source-bound native chart",
+      "title_kind": "scientific",
+      "evidence": ["source_numbers"],
+      "layout": "Title Only",
+      "elements": [
+        {
+          "id": "native-source-chart",
+          "kind": "chart",
+          "chart_data": "@CHART_DATA_ABSOLUTE@",
+          "chart_data_hash": "@CHART_HASH@",
+          "evidence": ["control_cell", "response_cell", "source_numbers"],
+          "box": [0.065, 0.23, 0.62, 0.60],
+          "data_labels": true
+        },
+        {
+          "id": "chart-context",
+          "kind": "text",
+          "paragraphs": [
+            {"text": "1.0与2.0只是接口值。", "evidence": ["source_numbers"]},
+            {"text": "误差值按原列传递。", "evidence": ["error_rule"]}
+          ],
+          "box": [0.72, 0.25, 0.22, 0.48],
+          "font_size_pt": 18,
+          "font_name": "Noto Sans CJK SC"
+        }
+      ],
+      "notes": {
+        "body": "指出柱形图由原始CSV两行驱动，内嵌工作簿也可回读。误差仅沿用已报告的数值，不能在本界面测试中自行命名为SEM、SD或显著性。",
+        "evidence": ["source_numbers", "error_rule"]
+      }
+    },
+    {
+      "id": "constraints",
+      "role": "limitations",
+      "title": "证据、编辑与渲染复核",
+      "title_kind": "navigation",
+      "layout": "Title Only",
+      "elements": [
+        {
+          "id": "constraints",
+          "kind": "text",
+          "paragraphs": [
+            {"text": "证据与备注索引持续保留。", "evidence": ["map"]},
+            {"text": "原图裁剪与原生图表需分别描述。", "evidence": ["different_visuals"]},
+            {"text": "逐页预览经实际检查后再确认。", "evidence": ["review_rule"]},
+            {"text": "没有证据的事实不予补造。", "evidence": ["uncertainty"]}
+          ],
+          "box": [0.075, 0.205, 0.85, 0.60],
+          "font_size_pt": 20,
+          "font_name": "Noto Sans CJK SC"
+        }
+      ],
+      "notes": {
+        "body": "最后回到交付边界：来源映射和讲稿供复核，原生对象供编辑，真实预览供视觉检查。合成示例不能替代正式论文阅读、科学判断或平台对照评测。",
+        "evidence": ["map", "review_rule", "uncertainty"],
+        "locator_labels": ["sources.txt:closing constraints"]
+      }
+    }
+  ],
+  "uncertainty": [
+    "This is a synthetic software-interface example. The template, PDF and PPTX are generated in the working directory for testing; these binary artifacts are not public submission resources.",
+    "Any identifier referring to a real research question, organism, statistical method or organizer case would need to be supplied by that actual case, not by this example."
+  ]
+}

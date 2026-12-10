@@ -1,0 +1,16 @@
+{
+  "source_id": "measurements.csv",
+  "type": "bar",
+  "category_column": "group",
+  "unit_y": "synthetic units",
+  "series": [
+    {
+      "name": "Synthetic series",
+      "column": "value",
+      "unit_column": "unit",
+      "error_column": "error",
+      "error_meaning": "reported synthetic error",
+      "error_unit": "synthetic units"
+    }
+  ]
+}

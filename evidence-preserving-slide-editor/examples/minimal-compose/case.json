@@ -1,0 +1,22 @@
+{
+  "case_id": "SYN-COMPOSE-001",
+  "instruction": "Synthetic interface validation only. Compose six pages from three explicitly allowlisted synthetic sources. This is not an organizer case and contains no scientific research result.",
+  "constraints": {
+    "slide_count": 6,
+    "audience": "software interface testers",
+    "minimum_font_size_pt": 16,
+    "synthetic_target_minutes": 4,
+    "synthetic_seconds_per_slide": 40
+  },
+  "output_contract": {
+    "editable_file": "Actual editable PPTX file path",
+    "page_evidence_map": "Page-by-page evidence mapping",
+    "speaker_notes": "Actual per-slide speaker notes",
+    "render_record": "Actual PDF/PNG render and version record",
+    "status": "complete or partial with reasons",
+    "sources": "Source identifiers and unresolved limitations",
+    "limitations": "Uncertainty and unsupported material",
+    "case_id": "Actual synthetic case identifier",
+    "change_records": "Explicit source/object changes"
+  }
+}

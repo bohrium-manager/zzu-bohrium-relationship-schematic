@@ -1,0 +1,18 @@
+{
+  "case_id": "SYN-COMPOSE-001",
+  "synthetic_only": true,
+  "target_template": "target-template.pptx",
+  "scientific_source_allowlist": [
+    "sources.txt",
+    "synthetic_source.pdf",
+    "measurements.csv"
+  ],
+  "excluded_from_scientific_sources": [
+    "case.json",
+    "task.md",
+    "material.json",
+    "artifacts/slide-workorder.json",
+    "target-template.pptx"
+  ],
+  "note": "The allowlist is the sole scientific source scope. Work-order documents and the empty template are interface inputs, not evidence sources."
+}

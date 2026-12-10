@@ -1,0 +1,4 @@
+# Development-only synthetic PDF generation; formal cases do not install this
+# extra package or run synthetic generators.
+-r requirements.txt
+matplotlib>=3.8,<4

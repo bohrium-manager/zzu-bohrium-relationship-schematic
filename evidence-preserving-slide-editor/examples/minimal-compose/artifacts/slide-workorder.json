@@ -1,0 +1,28 @@
+{
+  "case_id": "SYN-COMPOSE-001",
+  "operation": "compose",
+  "slide_count": 6,
+  "template": "target-template.pptx",
+  "scientific_sources": [
+    "sources.txt",
+    "synthetic_source.pdf",
+    "measurements.csv"
+  ],
+  "requirements": [
+    "Preserve literal evidence locators and nonempty speaker notes.",
+    "Use a native editable chart driven by the two CSV data rows.",
+    "Crop the synthetic PDF without redrawing its content.",
+    "Render the current PPTX but leave completion pending actual agent visual review."
+  ],
+  "non_scientific_documents": [
+    "case.json",
+    "task.md",
+    "material.json",
+    "artifacts/slide-workorder.json"
+  ],
+  "synthetic_time_allocation": {
+    "target_minutes": 4,
+    "seconds_per_slide": 40,
+    "measured_delivery": false
+  }
+}
